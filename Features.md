@@ -20,8 +20,6 @@
 
 - can run multiple servers
 
-- script auto update from github (optional)
-
 - send email notifications after 3 crashes within a 5 minute time limit (optional)
 
 - send email notifications when server updated (optional)
