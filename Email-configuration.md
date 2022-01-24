@@ -1,6 +1,6 @@
 This is optional. You can skip this and the script will use it's default values (email integration being disabled).
 
-You can run this function with root privileges so the script can add the postfix configuration to `/etc/postfix/main.cf` and `/etc/postfix/sasl_passwd` or it can be executed with the isrsrv user to only change the configuration values in the script's email configuration file but you will have to add the configuration to `/etc/postfix/main.cf` and `/etc/postfix/sasl_passwd` manually.
+You can run this function with root privileges so the script can add the postfix configuration to `/etc/postfix/main.cf` and `/etc/postfix/sasl_passwd` or it can be executed with the mcsrv user to only change the configuration values in the script's email configuration file but you will have to add the configuration to `/etc/postfix/main.cf` and `/etc/postfix/sasl_passwd` manually.
 
 -------------------------
 
@@ -11,7 +11,7 @@ To use the email function for instance with a gmail account you have to enable t
 Run the script with root privliges and follow the instructions:
 
 ```
-sudo isrsrv-script config_email
+sudo mcsrv-script config_email
 ```
 
 -------------------------
@@ -55,7 +55,7 @@ sudo systemctl enable postfix
 Create the following file and add these lines to it based on your desired configuration (1 is true, 0 is false):
 
 ```
-/srv/isrsrv/config/isrsrv-email.conf
+/srv/mcsrv/config/mcsrv-email.conf
 ```
 
 ```
