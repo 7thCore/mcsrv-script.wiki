@@ -4,10 +4,10 @@ There's really not much to do with the first configuration of the script appart 
 
 # User login and script configuration
 
-Login to the isrsrv user, run the script and follow the instructions:
+Login to the mcsrv user, run the script and follow the instructions:
 
 ```
-isrsrv-script config_script
+mcsrv-script config_script
 ```
 
 # Manual configuration
@@ -15,32 +15,28 @@ isrsrv-script config_script
 These are the default values for the script configuration:
 
 ```
-/srv/isrsrv/config/isrsrv-script.conf
+/srv/mcsrv/config/mcsrv-script.conf
 ```
 ```
 script_tmpfs=0
-script_commands=0
 script_bckp_delold=7
 script_log_delold=7
 script_log_game_delold=7
-script_dump_game_delold=7
+script_update_ignore_failed_startups=0
 script_timeout_save=120
 ```
 
 -------------------------
 
-# Wine prefix generation
+# Server configuration
 
-To generate the wine prefix execute the following commands:
+To generate a new server execute the following commands:
 
 ```
-Xvfb :5 -screen 0 1024x768x16 &
-env WINEARCH=win64 WINEDEBUG=-all WINEDLLOVERRIDES="mscoree=d" WINEPREFIX=/srv/isrsrv/server wineboot --init /nogui
-env WINEARCH=win64 WINEDEBUG=-all WINEPREFIX=/srv/isrsrv/server winetricks corefonts
-env DISPLAY=:5.0 WINEARCH=win64 WINEDEBUG=-all WINEPREFIX=/srv/isrsrv/server winetricks -q vcrun2012
-env WINEARCH=win64 WINEDEBUG=-all WINEPREFIX=/srv/isrsrv/server winetricks -q --force dotnet48
-env WINEARCH=win64 WINEDEBUG=-all WINEPREFIX=/srv/isrsrv/server winetricks sound=disabled
-pkill -f Xvfb
+mkdir /srv/mcsrv/server01
+systemctl --user enable mcsrv-vanilla@server01.service
 ```
+
+Copy your server.jar to the `server01` folder and start the server.
 
 -------------------------
