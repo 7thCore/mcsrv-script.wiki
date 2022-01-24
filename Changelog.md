@@ -1,5 +1,13 @@
 # Update 2022-01-24
 
+- fixed save deletion function
+
+- removed unused configuration strings
+
+-------------------------
+
+# Update 2022-01-24
+
 - Removed the installation function for packages and other system wide changes
 
 - Created packages for Arch and Debian based distros
