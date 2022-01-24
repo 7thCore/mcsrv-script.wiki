@@ -2,29 +2,28 @@
 Log in to your server with ssh and execute:
 
 ```
-git clone https://github.com/7thCore/isrsrv-script
+git clone https://github.com/7thCore/mcsrv-script
 ```
 
-Copy the two isrsrv scripts to /usr/bin
+Copy the mcsrv script to /usr/bin
 
 ```
-cp ./isrsrv-script.bash /usr/bin/isrsrv-script
-cp ./isrsrv-commands.bash /usr/bin/isrsrv-commands
+cp ./mcsrv-script.bash /usr/bin/mcsrv-script
 ```
 
 # User and folder structure creation
 
-Create the isrsrv user
+Create the mcsrv user
 
 ```
-useradd --system -g isrsrv -d /srv/isrsrv/ -s /bin/bash isrsrv
+useradd --system -g mcsrv -d /srv/mcsrv/ -s /bin/bash mcsrv
 ```
 
 Create the folder structure for the server:
 
 ```
-mkdir -p /srv/isrsrv/{server,config,updates,backups,logs,tmpfs}
-mkdir -p /srv/isrsrv/.config/systemd/user
+mkdir -p /srv/mcsrv/{config,updates,backups,logs,tmpfs}
+mkdir -p /srv/mcsrv/.config/systemd/user
 ```
 
 # Service and timer installation
@@ -32,22 +31,22 @@ mkdir -p /srv/isrsrv/.config/systemd/user
 Copy all the .service and .timer files to the user directory
 
 ```
-cp ./*.service /srv/isrsrv/.config/systemd/user/
-cp ./*.timer /srv/isrsrv/.config/systemd/user/
+cp ./*.service /srv/mcsrv/.config/systemd/user/
+cp ./*.timer /srv/mcsrv/.config/systemd/user/
 ```
 
 # Bash profile installation and permissions configuration
 
-Copy the bash profile to the isrsrv directory
+Copy the bash profile to the mcsrv directory
 
 ```
-cp ./bash_profile /srv/isrsrv/.bash_profile
+cp ./bash_profile /srv/mcsrv/.bash_profile
 ```
 
 Give file permissions to the user
 
 ```
-chown -R isrsrv:isrsrv /srv/isrsrv
+chown -R mcsrv:mcsrv /srv/mcsrv
 ```
 
 # Configure user service
@@ -55,15 +54,15 @@ chown -R isrsrv:isrsrv /srv/isrsrv
 Start the user service and enable linger
 
 ```
-loginctl enable-linger isrsrv
-systemctl start user@$(id -u isrsrv).service
+loginctl enable-linger mcsrv
+systemctl start user@$(id -u mcsrv).service
 ```
 
 # User login and script configuration
 
 ```
-sudo -i -u isrsrv
-isrsrv-script config_script
+sudo -i -u mcsrv
+mcsrv-script config_script
 ```
 
 -------------------------
