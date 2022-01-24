@@ -1,5 +1,3 @@
--------------------------
-
 # Debian
 
 Enable 32 bit packages (if you haven't already):
