@@ -6,23 +6,17 @@ Install these packages if you're doing a manual instalaltion. Instructions are d
 
 -------------------------
 
-- xvfb
-
 - rsync
 
 - tmux
-
-- wine
-
-- winetricks
-
-- steamcmd
 
 - curl
 
 - wget
 
-- cabextract
+- jq
+
+- openjdk-jre-headless
 
 - postfix (optional for email notifications. When asked for configuration type you can select no configuration)
 
