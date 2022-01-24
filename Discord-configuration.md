@@ -6,10 +6,10 @@ You can run this function again to reconfigure, enable or disable Discord integr
 
 # Using the script
 
-Login to the isrsrv user, run the script and follow the instructions:
+Login to the mcsrv user, run the script and follow the instructions:
 
 ```
-isrsrv-script config_discord
+mcsrv-script config_discord
 ```
 
 -------------------------
@@ -19,7 +19,7 @@ isrsrv-script config_discord
 Create the following file and add these lines to it based on your desired configuration (1 is true, 0 is false):
 
 ```
-/srv/isrsrv/config/isrsrv-discord.conf
+/srv/mcsrv/config/mcsrv-discord.conf
 ```
 
 ```
@@ -32,7 +32,7 @@ discord_crash=1
 Then add your discord webhooks to the following file (each webhook has to be in it's own line):
 
 ```
-/srv/isrsrv/config/discord_webhooks.txt
+/srv/mcsrv/config/discord_webhooks.txt
 ```
 
 ```
