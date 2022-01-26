@@ -6,20 +6,36 @@ Install these packages if you're doing a manual instalaltion. Instructions are d
 
 -------------------------
 
-- rsync
+- bash
 
-- tmux
+- coreutils
+
+- grep
+
+- sed
+
+- awk
 
 - curl
 
+- rsync
+
 - wget
+
+- findutils
+
+- tmux
 
 - jq
 
-- openjdk-jre-headless
+- zip
 
-- postfix (optional for email notifications. When asked for configuration type you can select no configuration)
+- unzip
 
-- zip (optional but required if using the email feature)
+- p7zip
+
+- postfix
+
+- jre-openjdk-headless
 
 -------------------------
