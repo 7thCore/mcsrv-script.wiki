@@ -14,7 +14,7 @@
 | Server services managment: ||
 | `add_server` | Adds a server instance. |
 | `remove_server` | Removes a server instance. |
-| `enable_services <server number>` | Enables all services dependant on the configuration file of the script. |
+| `enable_services` | Enables all services dependant on the configuration file of the script. |
 | `disable_services` | Disables all services. The server and the script will not start up on boot anymore. |
 | `reload_services` | Reloads all services, dependant on the configuration file. |
 | Server and console managment: ||
@@ -26,12 +26,9 @@
 | `sync` | Sync from tmpfs to hdd/ssd. |
 | `attach <server number>` | Attaches to the tmux session of the specified server. |
 | Backup managment: ||
-| `backup` | Backup files, if server running or not. |
-| `autobackup` | Automaticly backup files when server running. |
+| `backup` | Backup files when server running. |
 | `delete_backup` | Delete old backups. |
 | Game specific functions: ||
 | `update` | Update the server, if the server is running it will save it, shut it down, update it and restart it. |
-| `update_spigot <server number>` | Update the server, if the server is running it will save it, shut it down, update it and restart it. |
-| `delete_save` | Delete the server's save game with the option for deleting/keeping the server.properties and other server files. |
 
 -------------------------
