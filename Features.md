@@ -1,8 +1,6 @@
 - auto backups
 
-- auto updates
-
-- script logging
+- auto updates (vanilla only)
 
 - auto restart if crashed
 
@@ -10,15 +8,19 @@
 
 - delete old logs
 
-- run from ramdisk
-
-- sync from ramdisk to hdd/ssd
-
 - start on os boot
 
 - shutdown gracefully on os shutdown
 
-- can run multiple servers
+- multiple server instance support
+
+- ramdisk support per instance
+
+- periodic sync from ramdisk to hdd/ssd
+
+- supports vanilla, forge and spigot
+
+- script logs all executed functions to it's own log
 
 - send email notifications after 3 crashes within a 5 minute time limit (optional)
 
