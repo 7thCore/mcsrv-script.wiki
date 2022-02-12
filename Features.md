@@ -16,6 +16,8 @@
 
 - ramdisk support per instance
 
+- notifications and automatic shutdown if ramdisk close to full
+
 - periodic sync from ramdisk to hdd/ssd
 
 - supports vanilla, forge and spigot

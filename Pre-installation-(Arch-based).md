@@ -20,7 +20,7 @@ sudo pacman -Sy
 # Install packages for manual installation
 
 ```
-sudo pacman -Sy bash coreutils sudo grep sed awk curl rsync wget findutils tmux jq zip unzip p7zip postfix jre-openjdk-headless
+sudo pacman -Sy bash coreutils sudo grep sed awk curl rsync wget findutils tmux jq zip unzip p7zip postfix s-nail jre-openjdk-headless
 ```
 
 -------------------------

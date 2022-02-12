@@ -17,7 +17,7 @@ sudo apt update
 # Install packages for manual installation
 
 ```
-sudo apt-get install bash coreutils sudo libpam-systemd grep sed gawk curl rsync wget findutils tmux jq zip unzip p7zip postfix openjdk-17-jre-headless
+sudo apt-get install bash coreutils sudo libpam-systemd grep sed gawk curl rsync wget findutils tmux jq zip unzip p7zip postfix s-nail openjdk-17-jre-headless
 ```
 
 -------------------------

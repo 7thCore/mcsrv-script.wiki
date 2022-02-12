@@ -18,12 +18,13 @@ These are the default values for the script configuration:
 /srv/mcsrv/config/mcsrv-script.conf
 ```
 ```
-script_tmpfs=0
 script_bckp_delold=7
 script_log_delold=7
 script_log_game_delold=7
+script_update_game=0
 script_update_ignore_failed_startups=0
 script_timeout_save=120
+script_tmpfs_space=90
 ```
 
 -------------------------
@@ -33,8 +34,8 @@ script_timeout_save=120
 To generate a new server execute the following commands:
 
 ```
-mkdir /srv/mcsrv/server01
-systemctl --user enable mcsrv-vanilla@server01.service
+mkdir /srv/mcsrv/server/server01
+systemctl --user enable mcsrv@server01.service
 ```
 
 Copy your server.jar to the `server01` folder and start the server.
