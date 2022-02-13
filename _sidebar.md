@@ -24,6 +24,8 @@
 
 [[Email configuration]]
 
+[[Using a diffrent java version]]
+
 [[Changelog]]
 
 [[License]]
