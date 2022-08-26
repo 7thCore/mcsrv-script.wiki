@@ -1,3 +1,9 @@
+# Update 2022-08-26
+
+- added server.jar sha1 check to initial vanilla download
+
+-------------------------
+
 # Update 2022-01-24
 
 - fixed save deletion function
