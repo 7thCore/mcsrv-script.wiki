@@ -34,7 +34,7 @@ This script creates a new non-sudo enabled user. It installs systemd services fo
 
 [[Email configuration]]
 
-[[Using a diffrent java version]]
+[[Environment file]]
 
 [[Changelog]]
 

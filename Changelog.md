@@ -1,3 +1,12 @@
+# Update 2022-08-27
+
+- overhauled server_add function
+- systemd services now use environment files per instance
+- environment files now contain jar arguments type and java version to run the server with
+- wiki update regarding environment file
+
+-------------------------
+
 # Update 2022-08-26
 
 - added server.jar sha1 check to initial vanilla download

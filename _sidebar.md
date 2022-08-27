@@ -22,7 +22,7 @@
 
 [[Email configuration]]
 
-[[Using a diffrent java version]]
+[[Environment file]]
 
 [[Changelog]]
 
