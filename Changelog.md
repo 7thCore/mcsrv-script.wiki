@@ -1,3 +1,11 @@
+# Update 2025-10-10
+
+- Removed more log functions
+- more fixed for systemd services
+- user added to systemd-journal group
+
+-------------------------
+
 # Update 2025-10-09
 
 - Additional fixes for systemd service routine
