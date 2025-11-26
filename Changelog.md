@@ -1,5 +1,11 @@
 # Update 2025-11-26
 
+- Added reset-failed systemd command to start function
+
+-------------------------
+
+# Update 2025-11-26
+
 - Updated folder structure
 
 -------------------------
