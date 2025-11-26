@@ -1,5 +1,11 @@
 # Update 2025-11-26
 
+- Fixed systemd service
+
+-------------------------
+
+# Update 2025-11-26
+
 - Added reset-failed systemd command to start function
 
 -------------------------
