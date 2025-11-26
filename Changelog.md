@@ -1,5 +1,11 @@
 # Update 2025-11-26
 
+- Updated folder structure
+
+-------------------------
+
+# Update 2025-11-26
+
 - Systemd units updated
 
 -------------------------
