@@ -4,6 +4,12 @@
 
 -------------------------
 
+# Update 2025-11-26
+
+- Systemd units updated
+
+-------------------------
+
 # Update 2025-10-10
 
 - Changed style of script name and version in output
